@@ -2,7 +2,7 @@ class CreateUsers < ActiveRecord::Migration[8.1]
   def change
     create_table :users do |t|
       t.string :name
-      t.string :amr@Amrs-MacBook-Pro
+      t.string :amr
 
       t.timestamps
     end
